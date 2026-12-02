@@ -6,6 +6,10 @@
 
 One short midnight toast recipe: a thick slice of sourdough with butter, mature cheddar, honey and chilli flakes — hot-honey cheddar toast, grilled until bubbling. Entry for make.fun's "The Midnight Toast Recipe Contest" bounty ($2).
 
+## The recipe
+
+Midnight Hot-Honey Cheddar Toast: butter the sourdough, pile on the cheddar, grill 2 minutes until it bubbles and blisters, then drizzle honey and scatter chilli flakes. Sweet, salty, warm with a slow heat — eaten standing in the kitchen, straight off the board.
+
 ## Run it
 
 ```sh
